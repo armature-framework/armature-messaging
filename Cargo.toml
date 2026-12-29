@@ -1,12 +1,12 @@
 [package]
 name = "armature-messaging"
-version = "0.8.0"
+version = "0.9.0"
 edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
-repository = "https://github.com/quinnjr/armature-messaging"
-homepage = "https://quinnjr.github.io/armature"
+repository = "https://github.com/armature-framework/armature-messaging"
+homepage = "https://armature-framework.github.io/armature"
 description = "Message broker integrations for the Armature framework - RabbitMQ, Kafka, NATS, and AWS SQS/SNS"
 keywords = ["messaging", "rabbitmq", "kafka", "nats", "sqs"]
 categories = ["web-programming", "asynchronous"]
@@ -43,11 +43,11 @@ time = { version = "0.3.47", features = ["parsing"] }
 lapin = { version = "4.11", optional = true }
 
 # Kafka
-rdkafka = { version = "0.39", features = ["cmake-build"], optional = true }
+rdkafka = { version = "0.40", features = ["cmake-build"], optional = true }
 
 # NATS
-async-nats = { version = "0.50", optional = true }
-nkeys = { version = "0.4", optional = true }
+async-nats = { version = "0.53", optional = true }
+nkeys = { version = "0.6", optional = true }
 
 # SDK default features are off to drop the legacy hyper-0.14 client and its
 # h2 0.3 (RUSTSEC-2026-0258); the hyper-1 `default-https-client` is kept.
@@ -58,7 +58,7 @@ aws-sdk-sns = { version = "1.125", default-features = false, features = ["defaul
 
 
 # mq-bridge integration
-mq-bridge = { version = "0.4", optional = true }
+mq-bridge = { version = "2.1", optional = true }
 anyhow = { version = "1.0", optional = true }
 
 [dev-dependencies]

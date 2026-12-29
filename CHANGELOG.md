@@ -9,6 +9,14 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-29
+
+### Changed
+
+- **Breaking (`nats` feature):** requires `async-nats` 0.53 (was 0.50), whose JetStream `Context` is returned by `jetstream()`, and `nkeys` 0.6 (was 0.4).
+- **Breaking (`mq-bridge` feature):** requires `mq-bridge` 2.1 (was 0.4), whose `MemoryChannel` is returned by `channel()`.
+- Requires `rdkafka` 0.40 (was 0.39) under `kafka`.
+
 ## [0.8.0] - 2026-12-04
 
 ### Changed
